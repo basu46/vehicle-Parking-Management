@@ -1,0 +1,54 @@
+/**
+ * Extra styles on top of Bootstrap — parking app theme
+ */
+:root {
+  --vp-primary: #0d6efd;
+  --vp-dark-bg: #0f172a;
+  --vp-card-shadow: 0 0.5rem 1rem rgba(15, 23, 42, 0.08);
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #f8fafc 0%, #e2e8f0 100%);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.card {
+  border: none;
+  box-shadow: var(--vp-card-shadow);
+  border-radius: 0.75rem;
+}
+
+.card-stat .display-6 {
+  font-weight: 700;
+  color: var(--vp-dark-bg);
+}
+
+.badge-slot-available {
+  background-color: #198754;
+}
+
+.badge-slot-occupied {
+  background-color: #dc3545;
+}
+
+.page-heading {
+  color: var(--vp-dark-bg);
+  font-weight: 700;
+}
+
+footer.footer-app {
+  margin-top: auto;
+  padding: 1rem 0;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.toast-container {
+  z-index: 1080;
+}
